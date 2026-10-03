@@ -1,0 +1,146 @@
+## Interstellar（Until 1:05:00）
+#### words
+- straights 直道
+- butt 屁股
+- wheat 小麦
+- barn 谷仓
+- herbicide 除草剂
+- poltergeist 捣蛋鬼
+- conference 会议
+- turbo 涡轮
+- okra 秋葵
+- blew 吹爆了
+- grab 抓住
+- spare 备胎
+- patch 修补
+- drone 无人机
+- answer 回答了
+- reservoir 水库
+- surveillance 监控
+- waistline 腰围
+- inseam 内缝
+- pilot 飞行员
+- caretaker 照料者，看管人
+- lunar 月亮的，月球的
+- federal 联邦的
+- missions 任务
+- propaganda 宣传
+- tale 故事
+- MRI 核磁共振仪
+- afterwards 后来
+- cyst 囊肿
+- calmer 更平静
+- haywire 失控
+- interfering 干涉
+- magnetism 磁场
+- anomaly 异常检测
+- gadget 小工具
+- bums 流浪汉
+- dropping 送...去上学
+- thick 厚的
+- coordinate 坐标
+- bolt 螺栓
+- cutter 刀具
+- fence 防卫网
+- facility 设施
+- grunt 家伙
+- vacuum cleaner 真空吸尘器
+- flat tire 爆胎
+- stumble 绊倒
+- salvage 打捞
+- trunk 后备箱
+- stratosphere 平流层
+- blight 枯萎病
+- unshakeable 不动摇的
+- faith 信念
+- nitrogen 氮气
+- thrive 蓬勃发展
+- suffocate 窒息
+- rangers 徘徊者
+- versatile 多功能的
+- expedition 远征
+- Lazarus 起死回生的拉撒路
+- solar system 太阳系
+- futile 徒劳的，送死的
+- craft 飞船
+- ever 曾经
+- barely 仅仅
+- simulator 模拟器
+- distortion 崎变
+- instrument 仪器
+- crash 事故
+- tripped 受到外力干扰
+- saturn 土星
+- disturbance 崎变
+- wormhole 虫洞
+- probes 探查
+- launch carrying 飞船
+- hibernation 休眠
+- rudimentary 基本的
+- chamber 房间
+- centrifuge 离心机
+- vehicle 车辆
+- viable 一定数量的
+- incubate 孵化
+- surrogacy 代孕
+- exponential 倍增
+- hypersleep 深度睡眠
+- giant 巨大的
+- sarcastic 尖酸刻薄的
+- deactivate 关闭
+- probe 探测
+- heater 加热器
+- thruster 推进器
+- beings 生命
+- diplomatic 外交的
+- trajectory 航行轨迹
+- gentle 温和的
+- rave 怒吼
+- adrift 漂泊流亡
+- cling 依偎
+- formidable 残酷
+- frightening 恐怖
+- rip 撕裂
+- gazelle 羚羊
+- shred 碎片
+- crew 一队人员
+- slingshot 弹弓
+- discretion 酌情处理
+- yachantsman 游艇爱好者
+- periscope 潜望镜
+
+
+
+#### Phrases
+- power up 加大马力
+- acres of 几亩...
+- blow of dirt 一阵尘土
+- shake a leg 快点，加把劲
+- get a move on 动作快点
+- looked it up 我查过了
+- grind it 把它磨碎，加把劲
+- supposed to 应该...
+- figure it out 自己想办法
+- what it means 意思是说
+- drive off 开车离去
+- come down 坠落
+- stop off 中途停留
+- surveillance drone 无人侦察机
+- run out of 用完了，...比较缺
+- get into a fistfight 发生肢体冲突
+- peeling off 剥落
+- came off 成功实现，结果是...
+- look down 低着头
+- all that matters 唯一重要的是
+- be couple of 几个，一对
+- take sb. down 放倒...
+- could spare ...比较有限
+- be looking out for 留意，密切关注
+- come along 出现
+- come up on 接近
+- desperate for 孤注一掷去...
+
+
+
+#### Sentences
+- What's that supposed to me？ 干嘛这么说？
