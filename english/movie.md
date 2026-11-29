@@ -108,7 +108,59 @@
 - discretion 酌情处理
 - yachantsman 游艇爱好者
 - periscope 潜望镜
-
+- rivet 铆钉
+- morbid 消极
+- confront 面对
+- hydrocarbons 碳氢化合物
+- organics 有机物
+- sterile 一片荒凉
+- sucks 吞噬
+- asteroids 小行星
+- granted 有道理
+- social utility 有效益的
+- social bonding 人际交往
+- child rearing 繁衍后代
+- perceive 感知
+- conscious 有意识的
+- drawn 绘制
+- extinction 灭绝
+- equation 等式
+- soffocate 窒息
+- undeniably 不可否认
+- chlorine 氯气
+- dissipate 消散
+- ammonia 氨气
+- crystalline 结晶的
+- hydrocarbon 烃
+- probe 探测器
+- expedition 远征
+- misidentify 误认
+- decommission 退役
+- sham 骗局
+- reconcile 调和
+- prohibit 禁止
+- singularity 奇点
+- oyster 牡蛎
+- species 人种
+- transcend 超越
+- empathy 共情
+- monstrous 滔天
+- sacrifice 牺牲
+- arrogance 傲慢
+- manipulate 操纵
+- auxiliary 辅助的
+- scrubber 净化器
+- crack 破解
+- spinning 旋转
+- tidal 潮汐
+- glimpse 瞥见
+- teary 含泪的
+- archival 归档的
+- distillery 蒸馏
+- squals 尖叫声
+- abundantly 大量的
+- resist 抵抗
+- coward 懦夫
 
 
 #### Phrases
@@ -139,6 +191,8 @@
 - come along 出现
 - come up on 接近
 - desperate for 孤注一掷去...
+- strike out 三振出局
+- blow over 刮风
 
 
 
