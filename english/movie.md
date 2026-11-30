@@ -1,4 +1,4 @@
-## Interstellar（Until 1:05:00）
+## Interstellar
 #### words
 - straights 直道
 - butt 屁股
@@ -161,7 +161,19 @@
 - abundantly 大量的
 - resist 抵抗
 - coward 懦夫
-
+- maroon 放逐
+- autopilot 自动驾驶
+- hatch 舱门
+- airlock 气密舱
+- depressurize 失去压力
+- spin 旋转
+- retro 复古的
+- truster 推进器
+- stratosphere 平流层
+- slippage 崎变
+- linkage 连锁
+- shed 甩掉
+- exert 超越
 
 #### Phrases
 - power up 加大马力
@@ -193,8 +205,18 @@
 - desperate for 孤注一掷去...
 - strike out 三振出局
 - blow over 刮风
-
-
+- pull back 后退
+- lin up 对齐
+- scratch out way 开辟出一条路
 
 #### Sentences
 - What's that supposed to me？ 干嘛这么说？
+
+## Inception
+#### words
+
+
+#### Phrases
+
+
+#### Sentences
