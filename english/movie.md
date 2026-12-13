@@ -212,11 +212,77 @@
 #### Sentences
 - What's that supposed to me？ 干嘛这么说？
 
-## Inception
+## Inception（00:30:00）
 #### words
-
+- resilient 有弹性的
+- parasite 寄生虫
+- bacteria 细菌
+- intestinal 肠道
+- worm 蠕虫
+- contagious 感染力
+- eradicate 根除
+- conscious 有意识的
+- defense 防御
+- vulnerable 易受伤害的
+- theft 偷走
+- extraction 盗梦
+- extractor 盗梦者
+- trick 窍门
+- therapish 心理医生
+- proposal 提议
+- dive 潜水
+- postwar 战后
+- threatening 威胁
+- dunk 推进
+- nest 巢
+- dilemma 进退两难
+- audition 试镜
+- deception 欺骗
+- stain 脏的
+- fray 磨损
+- polyester 聚酯纤维
+- rub 抚摸
+- expansion 扩张
+- Buenos Aires 布宜诺斯艾利斯
+- regard 尊敬
+- genesis 起源
+- inspiration 激励
+- crew 机务人员
+- inherit 继承
+- assemble 召集
+- broom 扫帚
+- extradition 引渡
+- bureaucratic 官僚的
+- occassional 偶尔的
+- stuffed animal 毛绒玩具
+- convince 设想
+- legitimate 合法的
+- corrupt 腐败
+- cathedrals 教堂
+- fantasy 幻想
+- potential 潜在的
+- inspiration 灵感
+- subconscious 潜意识
+- shoot 射杀
+- stab 刺杀
+- strangle 扼杀
+- vault 金库
+- jail 监狱
 
 #### Phrases
-
+- in order for... 为了...
+- left out 被遗漏
+- live up to 不负，达到
+- mess up 搞砸
+- getting off 下车
+- showing up 现身
+- lie low 潜伏
+- sniff out 嗅出
+- quiet down 平息
+- wind up 结尾
 
 #### Sentences
+- judging by the decor 从装横来看
+- take a leap of faith 放手一搏
+- I’d like you 我想让你
+- you're gonna have to do 你得这样做
