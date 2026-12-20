@@ -212,7 +212,7 @@
 #### Sentences
 - What's that supposed to me？ 干嘛这么说？
 
-## Inception（00:30:00）
+## Inception（01:10:00）
 #### words
 - resilient 有弹性的
 - parasite 寄生虫
@@ -268,6 +268,84 @@
 - strangle 扼杀
 - vault 金库
 - jail 监狱
+- converge 涌向
+- totem 图腾
+- charmer 魔术师，美女，迷人的人
+- reality 现实
+- yard 老巢
+- forger 伪装者
+- breed 品种
+- versatile 多才多艺的
+- bloody 血腥的
+- heir 继承人
+- dissolve 溶解，裁撤，裁员
+- monopolistic 垄断的
+- sentiment 倾向
+- mercy 怜悯
+- prejudice 偏见
+- chemist 药剂师
+- formulate 制定
+- compound 制药配方
+- interference 干涉
+- mombasa 蒙巴
+- paradoxical 矛盾的
+- penrose 彭罗斯
+- paradox 矛盾
+- disguise 掩饰
+- messing 胡闹
+- tailor 裁缝
+- sedative 镇静剂
+- perhaps 或许
+- conglomerate 集团
+- espionage 间谍
+- dominance 主宰
+- solely 完全
+- speciality 专长
+- take down 搞垮
+- litigation 诉讼
+- cherished 珍视的
+- attorney 律师
+- imperative 至关重要的
+- vulture 秃鹫
+- sicker 病的更重
+- ample 大量的
+- impersonate 模仿
+- conscious 有意识的
+- condescension 居高临下
+- track 追踪
+- topple 倾覆
+- specific 细节
+- layout 布局
+- sabotage 破坏
+- reconciliation 和解，和谐
+- catharsis 宣泄
+- specificity 明确
+- disturbance 干扰
+- kick 坠落
+- jolt 颠簸
+- snap 折断
+- unimpaired 未受损的
+- tipping 倾倒
+- trick 关键
+- penerate 穿透
+- knee 膝盖
+- maintenance 维护
+- attendant 机务人员
+- neater 更整洁
+- riddle 谜语
+- prison 监狱
+- honor 遵守
+- jail 监狱
+- immigration 移民
+- peed 小便
+- snappy 干脆利落的
+- ambushed 遭到伏击
+- violence 暴力
+- dealt 处理的
+- misery 苦难
+- agony 痛苦
+- sedated 处于镇静状态的
+- stake 赌注
 
 #### Phrases
 - in order for... 为了...
@@ -280,9 +358,24 @@
 - sniff out 嗅出
 - quiet down 平息
 - wind up 结尾
+- bury down 埋入
+- pick it up 学会
+- piss off 去你的
+- stick-in-the-mud 顽固不化的
+- so forth 等
+- at the mercy 任由摆布
+- split up 拆分，瓦解
+- figure out 弄清楚
+- break up 瓦解
+- bring out 拿出
+- not if 除非
+- is gonna be 将会是
+- walk away 闪开
+- pull over 靠边停车
 
 #### Sentences
 - judging by the decor 从装横来看
 - take a leap of faith 放手一搏
 - I’d like you 我想让你
 - you're gonna have to do 你得这样做
+- care for a lift？ 要搭车吗？
