@@ -212,7 +212,7 @@
 #### Sentences
 - What's that supposed to me？ 干嘛这么说？
 
-## Inception（01:10:00）
+## Inception（01:20:00）
 #### words
 - resilient 有弹性的
 - parasite 寄生虫
@@ -346,6 +346,14 @@
 - agony 痛苦
 - sedated 处于镇静状态的
 - stake 赌注
+- kidnapping 绑架
+- bastard 混蛋
+- scenario 场景
+- ransom 赎金
+- supersede 取代
+- inheritance 遗产
+- freight 货运
+- attorney 律师
 
 #### Phrases
 - in order for... 为了...
