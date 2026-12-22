@@ -354,6 +354,23 @@
 - inheritance 遗产
 - freight 货运
 - attorney 律师
+- Jesus Christ 耶稣基督
+- sane 精神正常的
+- psychiatrist 精神科医生
+- madness 内心
+- confront 面对
+- catharsis 宣泄
+- reconcile 和解
+- estranged 疏远的
+- animosity 敌意
+- tore 撕开
+- gambit 策略
+- perkier 更精神的
+- turbulence 气流
+- dump 扔掉
+- abdut 绑架
+- torturing 折磨 
+- taunt 嘲讽
 
 #### Phrases
 - in order for... 为了...
@@ -380,6 +397,12 @@
 - is gonna be 将会是
 - walk away 闪开
 - pull over 靠边停车
+- ever since 从那以后
+- coming down 正在落下
+- break out of here 突围
+- boxed in 包围
+- all over us 在我们身上各处
+- blown off 吹掉了
 
 #### Sentences
 - judging by the decor 从装横来看
