@@ -212,7 +212,7 @@
 #### Sentences
 - What's that supposed to me？ 干嘛这么说？
 
-## Inception（01:20:00）
+## Inception（02:00:00）
 #### words
 - resilient 有弹性的
 - parasite 寄生虫
@@ -371,6 +371,16 @@
 - abdut 绑架
 - torturing 折磨 
 - taunt 嘲讽
+- terrace 阳台
+- labyrinth 迷宫
+- antechamber 接待室
+- reviving 复苏
+- swear 发誓
+- defibrillator 除颤器
+- resilient 有韧性的
+- resilient 传染性
+- creeping 爬行
+- persecuted 受迫害的
 
 #### Phrases
 - in order for... 为了...
@@ -403,6 +413,7 @@
 - boxed in 包围
 - all over us 在我们身上各处
 - blown off 吹掉了
+- trap down 困住
 
 #### Sentences
 - judging by the decor 从装横来看
