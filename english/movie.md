@@ -381,6 +381,8 @@
 - resilient 传染性
 - creeping 爬行
 - persecuted 受迫害的
+- recess 休息
+- amend 修正
 
 #### Phrases
 - in order for... 为了...
