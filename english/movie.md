@@ -1,4 +1,4 @@
-## Interstellar
+## Interstella
 #### words
 - straights 直道
 - butt 屁股
@@ -212,7 +212,7 @@
 #### Sentences
 - What's that supposed to me？ 干嘛这么说？
 
-## Inception（02:00:00）
+## Inception
 #### words
 - resilient 有弹性的
 - parasite 寄生虫
@@ -423,3 +423,141 @@
 - I’d like you 我想让你
 - you're gonna have to do 你得这样做
 - care for a lift？ 要搭车吗？
+
+
+## Odyssey（01:40:00）
+#### words
+- fleet 舰队
+- trick 诡计
+- screaming 尖叫
+- Athena 雅典娜
+- entertain 招待
+- suitor 求婚者
+- stringy 瘦弱的
+- cattle 牲畜
+- pining 思念
+- sniveling 哭泣的
+- bastard 混蛋，杂种
+- hospitality 款待
+- disguise 伪装
+- thunder 雷鸣
+- sail 航行
+- Sparta 斯巴达
+- Trojan War 特洛伊战争
+- veteran 老兵
+- hasty 仓促的
+- pluck 采摘，拨弦
+- bow 弓
+- stealth 隐蔽
+- belly 腹部
+- cave 崩溃，逃窜
+- bully 欺凌
+- lottery 抽签
+- decreed 颁布
+- burial 葬礼
+- shroud 裹尸布
+- tale 传言，故事
+- mercy 怜悯
+- greedy 贪婪
+- impregnable 不可摧毁的
+- favorable 有利的
+- monstrous 滔天，残忍
+- crew 船员
+- vengeance 复仇
+- throne 王位
+- axes 斧子
+- bleeding 出血
+- spur 马靴
+- cowherd 牛仔
+- stink 臭味
+- misery 痛苦
+- pup 小伙子
+- dung 粪便
+- dawn 黎明
+- dusk 黄昏
+- tide 潮汐
+- injured 受伤的
+- drowning 溺水
+- amassing 积聚
+- lotus 莲花
+- provision 条款
+- oar 船桨
+- stow 收纳
+- rowing 划船
+- bastard 混蛋
+- assemble 组装
+- plundering 掠夺
+- flock 羊群
+- log 木头
+- rope 绳子
+- vengeance 复仇
+- beast 野兽
+- omens 预兆
+- curse 诅咒
+- feast 盛宴
+- warrior 战士
+- bard 诗人
+- voyage 航行
+- spin 编造
+- perished 丧生
+- bearing 方位，举止，风度
+- anchorage 锚地
+- mutiny 兵变
+- dagger 匕首
+- hog 猪
+- slaughter 屠宰
+- stew 炖菜
+- spot 地点，现场
+- hostess 女主人
+- crow 乌鸦
+- throttle 掐死
+- primal 原始的
+- urge 欲望
+- rape 强奸
+- pillage 掠夺
+- deluded 自欺欺人的
+- filthy 污秽
+- witch 巫婆
+- jug 水壶
+- hades 冥界，黄泉路
+- hell 地狱
+- trench 沟渠
+- defy 违抗
+- testament 遗嘱
+- lament 哀叹
+- scraps 碎片
+- adrift 漂流
+- anointed 受膏者
+- poison 毒药
+- ploted 策划了
+- garland 花环
+- prophecy 预言
+- lure 引诱
+- wax 蜡
+- whirlpool 漩涡
+- graze 放牧
+- comrade 战友
+- lotus 莲花
+- reputation 名誉
+- discreet 慎重，保守秘密
+- unraveling 拆掉，毁掉
+- bandits 强盗，土匪
+- swine 猪
+- raid 袭击
+- mercenary 雇佣兵
+- evict 驱逐
+- volatile 违反
+- tie 绑
+- mast 桅杆
+- ration 配给，口粮
+- itch 痒处
+
+#### Phrases
+- line up 排成一行
+- bleeding us 榨干我们
+- carry away 带走，得意忘形
+- hold out 坚持
+- spread out 散开
+- jam something 塞进某物
+- bellies and hot blood 血气方刚
+- spare a thought 想想，顾及
