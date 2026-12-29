@@ -425,7 +425,7 @@
 - care for a lift？ 要搭车吗？
 
 
-## Odyssey（01:40:00）
+## Odyssey（02:00:00）
 #### words
 - fleet 舰队
 - trick 诡计
@@ -551,6 +551,16 @@
 - mast 桅杆
 - ration 配给，口粮
 - itch 痒处
+- monstrous 巨大的
+- hoist 升起
+- sail 帆
+- canyon 峡谷
+- slope 斜坡
+- steer 掌舵
+- swear 发誓
+- drown 淹死
+- sap 削弱
+- leap 飞跃
 
 #### Phrases
 - line up 排成一行
@@ -561,3 +571,7 @@
 - jam something 塞进某物
 - bellies and hot blood 血气方刚
 - spare a thought 想想，顾及
+- shoot out 冲出
+- get a grip 稳住
+- oars in 收浆
+- oars out 放桨
