@@ -424,7 +424,6 @@
 - you're gonna have to do 你得这样做
 - care for a lift？ 要搭车吗？
 
-
 ## Odyssey（02:00:00）
 #### words
 - fleet 舰队
@@ -561,6 +560,18 @@
 - drown 淹死
 - sap 削弱
 - leap 飞跃
+- hostage 人质
+- bandits 强盗
+- hospitality 款待
+- spared 饶过  
+- priest 神父
+- robe 长袍
+- bristle 怒发
+- shroud 笼罩着
+- bard 诗人
+- filthy 肮脏的
+- bait 戏弄，诱饵
+- anarchy 无政府状态
 
 #### Phrases
 - line up 排成一行
@@ -575,3 +586,4 @@
 - get a grip 稳住
 - oars in 收浆
 - oars out 放桨
+- slip out 溜出去
