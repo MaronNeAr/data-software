@@ -1,4 +1,4 @@
-## Interstella
+## Interstellar
 #### words
 - straights 直道
 - butt 屁股
@@ -424,7 +424,7 @@
 - you're gonna have to do 你得这样做
 - care for a lift？ 要搭车吗？
 
-## Odyssey（02:00:00）
+## Odyssey
 #### words
 - fleet 舰队
 - trick 诡计
@@ -572,6 +572,9 @@
 - filthy 肮脏的
 - bait 戏弄，诱饵
 - anarchy 无政府状态
+- mockery 耻辱
+- shield 盾牌
+- spear 矛
 
 #### Phrases
 - line up 排成一行
@@ -587,3 +590,4 @@
 - oars in 收浆
 - oars out 放桨
 - slip out 溜出去
+- step up 站出来
