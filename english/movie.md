@@ -1,4 +1,4 @@
-## Interstellar
+## Interstell
 #### words
 - straights 直道
 - butt 屁股
@@ -591,3 +591,123 @@
 - oars out 放桨
 - slip out 溜出去
 - step up 站出来
+
+## The Dark Knight（01:30:00）
+#### words
+- plenty 充足
+- paint 画，涂料
+- tootsie 小妞
+- wired 有线
+- volts 伏特
+- mob 黑帮
+- betting 打赌
+- elect 竞选
+- compaign 战役
+- superstitious 迷信
+- investigation 调查
+- pldege 保证
+- crawling 爬行
+- beware 堤防
+- assume 假设
+- loose 松开
+- diagnosis 诊断
+- hockey 冰球
+- pad 护具，软垫
+- resist 抵抗
+- smalltimers 小人物
+- detective 侦探
+- stubborn 固执
+- penthouse 豪宅
+- mansion 大厦
+- stitch 缝合
+- mess模糊
+- oblige 义务
+- mauled 被袭击
+- copycat 冒牌货
+- district 区域
+- attorney 律师，检察长
+- backward 落后
+- presiding 主持
+- counselor 检察长
+- sworn 宣誓
+- crime 犯罪
+- order 肃静
+- witness 证人
+- hostile 敌人
+- granted 准许
+- fiber 纤维
+- caliber 口径
+- rattled 心慌意乱的
+- Crimes Unit 重案组
+- drag 拖来，拉来
+- irradiated 辐射的
+- liaise 联络的
+- vigilante 义务警员
+- malfunctioning 发生故障
+- launderer 洗钱的人
+- bold 大胆
+- warrant 保证，授权
+- seizure 发作，夺取
+- venture 冒险
+- board 董事会
+- replenished 补充
+- diligence 勤勉
+- consultant 顾问
+- clockwork 发条装置
+- inspector 督察员
+- ballerina 芭蕾舞女演员 
+- jurisdiction 管辖权
+- idolize 崇拜
+- scum 恶霸，废物
+- villain 恶棍
+- mantle 披风
+- Caped Crusader 披风斗士
+- sneak 潜行
+- fundraiser 筹款晚会
+- reelection 连任
+- two-bit 两位
+- wackjob 疯子，跳梁小丑
+- indeed 的确
+- seize 查封
+- extradite 引渡
+- proposition 提议
+- freak 怪胎
+- squel 压制，平息，消除
+- squealer 告密者
+- nickel 镍
+- clown 小丑
+- vault 金库，保险库
+- rookie 手下
+- racketeering 敲诈勒索
+- circumstance 环境
+- lieutenant 中将
+- hardened plates 强化套装
+- titanium-dipped 镀钛
+- weave 编织
+- agile 敏捷
+- vulnerable 脆弱的
+- rottweiler 罗威纳犬
+- Chihuahuas 吉娃娃
+- smugglers 走私贩
+- alibi 不在场证明 
+
+#### Phrases
+- sit it out 袖手旁观
+- take a slice 坐享其成
+- dial out 拨出
+- bunch of 一堆，一批
+- ought to 应该做某事
+- step up 加紧
+- by the way 顺便说一下
+- right cross 右手重拳
+- hell of ... 很棒的
+- fancy stuff 高级玩意
+- run out 破产，用完
+- figure out 弄清楚
+- standing up for what's right 见义勇为
+- stood by 在旁边守侯
+- sneak out 偷偷溜出去
+- what the hell 我勒个去
+- pull head off 把头拧下来
+- wind the clock 给时钟上发条，回想
+- out of proportion 不成比例
